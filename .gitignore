@@ -1,0 +1,5 @@
+node_modules/
+splats/*
+!splats/.gitkeep
+*.log
+.DS_Store
